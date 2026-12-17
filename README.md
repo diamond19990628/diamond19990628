@@ -7,7 +7,7 @@ Full Stack Web Engineer
 
 💻 Tech Stack
 - Frontend: React, TypeScript, jquery
-- Backend: Java, Spring Boot, PHP, ColdFusion, Go, Python, FastAPI
+- Backend: Java, Spring Boot, PHP, ColdFusion, Go, Python, FastAPI, node.js
 - Database: MySQL, oracle, sqlserver, snowflake
 - Tools: AWS, Git, Linux, Docker
 
